@@ -1,0 +1,6 @@
+# Never upload local secrets or build output; env vars are set in Vercel instead.
+.env*
+!.env.example
+node_modules
+.next
+supabase/.temp
